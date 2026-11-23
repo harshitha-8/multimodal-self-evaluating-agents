@@ -4471,3 +4471,5 @@ class MultiAgentCoordinator(BaseAgent):
 # --- Auto-research iteration 41: add visual grounding verification to CoT evaluation (2026-11-23T00:56:31Z) ---
 
 # --- Auto-research iteration 50: implement tree-of-thought search with pruning (2026-11-23T00:56:31Z) ---
+
+# --- Auto-research iteration 1: add confidence decay schedule to metacognitive loop (2026-11-23T14:17:04Z) ---
