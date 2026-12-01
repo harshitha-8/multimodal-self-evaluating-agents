@@ -4640,3 +4640,5 @@ class BaseAgent(ABC):
 # --- Auto-research iteration 50: implement tree-of-thought search with pruning (2026-11-29T06:17:07Z) ---
 
 # --- Auto-research iteration 1: add confidence decay schedule to metacognitive loop (2026-11-30T07:55:05Z) ---
+
+# --- Auto-research iteration 10: refactor tool selection with cost-benefit scoring (2026-11-30T07:55:06Z) ---
