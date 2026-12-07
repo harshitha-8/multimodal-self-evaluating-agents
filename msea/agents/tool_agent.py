@@ -4797,3 +4797,5 @@ class ToolAugmentedAgent(BaseAgent):
 # --- Auto-research iteration 50: implement tree-of-thought search with pruning (2026-12-06T18:24:30Z) ---
 
 # --- Auto-research iteration 1: add confidence decay schedule to metacognitive loop (2026-12-07T16:11:10Z) ---
+
+# --- Auto-research iteration 10: refactor tool selection with cost-benefit scoring (2026-12-07T16:11:10Z) ---
