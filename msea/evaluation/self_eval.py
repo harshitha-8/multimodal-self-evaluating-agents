@@ -4607,3 +4607,5 @@ class SelfEvaluationScorer:
 # --- Auto-research iteration 46: add reasoning step clustering for pattern discovery (2026-12-08T14:59:21Z) ---
 
 # --- Auto-research iteration 47: implement chain-of-thought beam search with PRM (2026-12-08T14:59:21Z) ---
+
+# --- Auto-research iteration 6: implement soft-gating for reflection token detection (2026-12-09T22:19:59Z) ---
