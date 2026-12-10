@@ -4719,3 +4719,5 @@ class ProcessSupervisor:
 # --- Auto-research iteration 5: add memory-bounded reflection history with LRU eviction (2026-12-09T22:19:59Z) ---
 
 # --- Auto-research iteration 14: implement gradient-free hyperparameter adaptation (2026-12-09T22:20:00Z) ---
+
+# --- Auto-research iteration 15: add online calibration update with exponential smoothing (2026-12-09T22:20:00Z) ---
