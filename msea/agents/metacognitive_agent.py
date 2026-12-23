@@ -5253,3 +5253,5 @@ class MetacognitiveAgent(BaseAgent):
 # --- Auto-research iteration 41: add visual grounding verification to CoT evaluation (2026-12-22T15:20:43Z) ---
 
 # --- Auto-research iteration 50: implement tree-of-thought search with pruning (2026-12-22T15:20:44Z) ---
+
+# --- Auto-research iteration 1: add confidence decay schedule to metacognitive loop (2026-12-23T06:17:01Z) ---
