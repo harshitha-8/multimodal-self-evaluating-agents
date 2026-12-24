@@ -4971,3 +4971,5 @@ class PerceptualUncertainty:
 # --- Auto-research iteration 22: implement multi-scale feature extraction for DINOv2 (2026-12-24T16:09:00Z) ---
 
 # --- Auto-research iteration 23: add feature normalization with learnable temperature (2026-12-24T16:09:00Z) ---
+
+# --- Auto-research iteration 32: implement multi-crop ensemble for robust features (2026-12-24T16:09:01Z) ---
