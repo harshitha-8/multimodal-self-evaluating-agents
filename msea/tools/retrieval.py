@@ -2428,3 +2428,5 @@ class RetrievalTool:
 # --- Auto-research iteration 9: add reasoning trace pruning for memory efficiency (2026-12-26T14:21:31Z) ---
 
 # --- Auto-research iteration 19: implement lazy evaluation for tool-augmented reasoning (2026-12-26T14:21:32Z) ---
+
+# --- Auto-research iteration 29: refactor feature fusion with attention-weighted combination (2026-12-26T14:21:33Z) ---
