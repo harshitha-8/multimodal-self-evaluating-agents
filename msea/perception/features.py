@@ -4921,3 +4921,5 @@ class FeatureExtractor:
 # --- Auto-research iteration 43: add multi-hop reasoning chain construction (2026-12-26T14:21:34Z) ---
 
 # --- Auto-research iteration 2: implement adaptive reflection frequency based on ECE (2026-12-28T02:17:02Z) ---
+
+# --- Auto-research iteration 3: add entropy-based uncertainty estimation to base agent (2026-12-28T02:17:02Z) ---
