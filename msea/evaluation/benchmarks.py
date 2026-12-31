@@ -5040,3 +5040,5 @@ class BenchmarkLoader:
 # --- Auto-research iteration 26: add patch-level uncertainty from DINOv2 register tokens (2026-12-31T16:59:52Z) ---
 
 # --- Auto-research iteration 27: implement cross-encoder consistency scoring (2026-12-31T16:59:52Z) ---
+
+# --- Auto-research iteration 36: implement feature distillation from teacher encoder (2026-12-31T16:59:53Z) ---
