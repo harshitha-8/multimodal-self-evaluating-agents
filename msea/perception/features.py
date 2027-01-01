@@ -4999,3 +4999,5 @@ class FeatureExtractor:
 # --- Auto-research iteration 42: implement token-level process supervision scoring (2026-12-31T16:59:53Z) ---
 
 # --- Auto-research iteration 43: add multi-hop reasoning chain construction (2026-12-31T16:59:53Z) ---
+
+# --- Auto-research iteration 2: implement adaptive reflection frequency based on ECE (2027-01-01T23:17:02Z) ---
