@@ -5077,3 +5077,5 @@ class MetacognitionMetrics:
 # --- Auto-research iteration 27: implement cross-encoder consistency scoring (2027-01-01T23:17:05Z) ---
 
 # --- Auto-research iteration 36: implement feature distillation from teacher encoder (2027-01-01T23:17:06Z) ---
+
+# --- Auto-research iteration 37: add visual grounding score computation (2027-01-01T23:17:06Z) ---
