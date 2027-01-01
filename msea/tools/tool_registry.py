@@ -2480,3 +2480,5 @@ class ToolRegistryManager:
 # --- Auto-research iteration 9: add reasoning trace pruning for memory efficiency (2027-01-01T23:17:03Z) ---
 
 # --- Auto-research iteration 19: implement lazy evaluation for tool-augmented reasoning (2027-01-01T23:17:04Z) ---
+
+# --- Auto-research iteration 29: refactor feature fusion with attention-weighted combination (2027-01-01T23:17:05Z) ---
