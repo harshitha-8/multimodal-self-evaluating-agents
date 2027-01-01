@@ -5028,3 +5028,5 @@ class BenchmarkLoader:
 # --- Auto-research iteration 46: add reasoning step clustering for pattern discovery (2026-12-29T07:28:29Z) ---
 
 # --- Auto-research iteration 47: implement chain-of-thought beam search with PRM (2026-12-29T07:28:29Z) ---
+
+# --- Auto-research iteration 6: implement soft-gating for reflection token detection (2026-12-31T16:59:52Z) ---
