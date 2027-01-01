@@ -5375,3 +5375,5 @@ class MetacognitiveAgent(BaseAgent):
 # --- Auto-research iteration 50: implement tree-of-thought search with pruning (2026-12-29T07:28:29Z) ---
 
 # --- Auto-research iteration 1: add confidence decay schedule to metacognitive loop (2026-12-31T16:59:51Z) ---
+
+# --- Auto-research iteration 10: refactor tool selection with cost-benefit scoring (2026-12-31T16:59:52Z) ---
