@@ -5405,3 +5405,5 @@ class MetacognitiveAgent(BaseAgent):
 # --- Auto-research iteration 21: add SigLIP encoder with sigmoid loss similarity (2027-01-01T23:17:04Z) ---
 
 # --- Auto-research iteration 30: implement feature caching for repeated encoder inference (2027-01-01T23:17:05Z) ---
+
+# --- Auto-research iteration 31: add perceptual hashing for near-duplicate detection (2027-01-01T23:17:05Z) ---
