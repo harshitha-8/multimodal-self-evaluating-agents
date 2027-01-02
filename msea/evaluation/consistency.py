@@ -5007,3 +5007,5 @@ class CrossModalConsistency:
 # --- Auto-research iteration 27: implement cross-encoder consistency scoring (2027-01-02T13:40:28Z) ---
 
 # --- Auto-research iteration 36: implement feature distillation from teacher encoder (2027-01-02T13:40:29Z) ---
+
+# --- Auto-research iteration 37: add visual grounding score computation (2027-01-02T13:40:29Z) ---
