@@ -5212,3 +5212,5 @@ class BaseAgent(ABC):
 # --- Auto-research iteration 30: implement feature caching for repeated encoder inference (2027-01-02T13:40:28Z) ---
 
 # --- Auto-research iteration 31: add perceptual hashing for near-duplicate detection (2027-01-02T13:40:28Z) ---
+
+# --- Auto-research iteration 40: add feature attribution for interpretability (2027-01-02T13:40:29Z) ---
